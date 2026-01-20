@@ -48,19 +48,18 @@ Hua Linfu 華林甫. "Qingdai yilai Sanxia diqu shuihan zaihai de chubu yanjiu" 
 
 ### For Claude Code
 
-1. Download or clone this repository
-2. Copy the skill to your Claude skills directory:
+1. Clone or download this repository
+2. Copy the `skill/` folder to your Claude Code skills directory:
    ```bash
-   cp -r chinese-zotero-import ~/.claude/skills/
+   cp -r skill ~/.claude/skills/chinese-zotero-import
    ```
-3. The skill will be automatically available in Claude Code
+3. Restart Claude Code to load the skill
 
-### For Claude Desktop
+### Alternative: Direct Download
 
-1. Download the skill as a zip file
-2. In Claude Desktop, go to Settings > Skills
-3. Click "Import Skill" and select the zip file
-4. The skill will be installed and ready to use
+1. Download just the `skill/` folder from this repository
+2. Rename it to `chinese-zotero-import` and place it at `~/.claude/skills/chinese-zotero-import/`
+3. Restart Claude Code
 
 ## Usage
 
